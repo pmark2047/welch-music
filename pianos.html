@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yamaha acoustic and digital pianos | Welch Music Center</title>
+    <meta
+      name="description"
+      content="Welch Music Center in Boise, Idaho. Yamaha pianos, school instrument rentals, repairs, tuning, recitals and more."
+    />
+    <link rel="icon" type="image/jpeg" href="assets/welch-logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="financing">
+      <a href="pianos.html#financing"
+        >Store Wide Financing 24 Months 0% Interest — on approved credit, terms
+        and conditions apply.</a
+      >
+    </div>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="logo" href="index.html"
+          ><img
+            src="assets/welch-logo.jpg"
+            width="303"
+            height="96"
+            alt="Welch Music Center home"
+        /></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="navigation"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav class="nav" id="navigation" aria-label="Main navigation">
+          <a href="pianos.html" aria-current="page">Pianos</a
+          ><a href="rentals.html">Rentals</a
+          ><a href="repairs-tuning.html">Repairs &amp; Tuning</a
+          ><a href="recital-hall.html">Recital Hall</a
+          ><a href="guitars-orchestra.html">Guitars &amp; Orchestra</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap stack">
+          <h1>Yamaha pianos</h1>
+          <p>
+            Explore acoustic grands and uprights, Clavinova digital pianos, and
+            P-Series digital pianos at Boise’s premier authorized Yamaha piano
+            dealer.
+          </p>
+          <a class="button" href="contact.html">Visit the showroom</a>
+        </div>
+      </section>
+      <div class="wrap sections">
+        <div class="cards">
+          <article class="stack">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1739722516284-cd755a5bb8f1?auto=format&amp;fit=max&amp;w=2400&amp;q=85"
+                alt="A grand piano in a living room"
+              />
+              <figcaption>Illustrative photography</figcaption>
+            </figure>
+            <h3>Acoustic pianos</h3>
+            <p>
+              Compare the response and resonance of a grand with the upright’s
+              smaller footprint. Play the same passage on each and listen to how
+              the sound carries.
+            </p>
+          </article>
+          <article class="stack">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1778585040706-988a0b7e6cad?auto=format&amp;fit=max&amp;w=1200&amp;q=82"
+                alt="Hands playing a white digital piano"
+              />
+              <figcaption>Illustrative photography</figcaption>
+            </figure>
+            <h3>Digital pianos</h3>
+            <p>
+              Explore Clavinova and P-Series. Compare how the keys respond when
+              you play softly and loudly, and consider where and how you plan to
+              practice.
+            </p>
+          </article>
+        </div>
+        <section id="find-your-fit" class="stack">
+          <h2>Find your fit</h2>
+          <p>
+            Bring a piece you can play comfortably. Try the same quiet passage,
+            a few repeated notes, and a sustained chord on each piano. Notice
+            the effort your hands need, how clearly you hear each note, and how
+            the sound changes with the pedal. Think about the space where you’ll
+            play and whether you need headphone practice or portability.
+          </p>
+          <a class="button" href="contact.html">Visit the showroom</a>
+        </section>
+        <section class="callout stack" id="financing">
+          <h2>Store wide financing</h2>
+          <p>
+            Store Wide Financing 24 Months 0% Interest — on approved credit,
+            terms and conditions apply.
+          </p>
+        </section>
+        <section class="request" id="inquiry">
+          <div class="stack">
+            <h2>Piano interest</h2>
+            <p>
+              Demo only. Requests are saved in this browser and are never sent
+              to Welch Music Center. For a real inquiry, call
+              <a href="tel:+12083223388">(208) 322-3388</a>.
+            </p>
+            <section class="requests stack" aria-label="Demo requests">
+              <h3>Demo requests</h3>
+              <p class="empty">No demo requests saved yet.</p>
+              <ul></ul>
+            </section>
+          </div>
+          <form class="stack" data-demo-form="piano">
+            <div class="field">
+              <label for="field-piano-type">Piano type</label
+              ><select id="field-piano-type" required name="Piano type">
+                <option value="">Choose an option</option>
+                <option>Acoustic</option>
+                <option>Digital</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="field-family">Family</label
+              ><select id="field-family" required name="Family">
+                <option value="">Choose an option</option>
+                <option>Grand</option>
+                <option>Upright</option>
+                <option>Clavinova</option>
+                <option>P-Series</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <button class="button" type="submit" disabled>
+              Save demo request
+            </button>
+            <p class="status" role="status"></p>
+          </form>
+        </section>
+        <section class="faq stack">
+          <h2>Frequently asked questions</h2>
+          <div>
+            <details>
+              <summary>Can I try pianos in person?</summary>
+              <p>
+                Visit the Boise showroom to compare the feel and sound in
+                person.
+              </p>
+            </details>
+            <details>
+              <summary>Which digital piano families can I explore?</summary>
+              <p>
+                Welch Music Center carries Yamaha digital pianos, including
+                Clavinova and P-Series.
+              </p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="stack">
+            <a class="logo" href="index.html"
+              ><img
+                src="assets/welch-logo.jpg"
+                width="303"
+                height="96"
+                alt="Welch Music Center home"
+            /></a>
+            <p>Make music for the next 50 years!</p>
+          </div>
+          <div class="stack">
+            <h2>Visit the showroom</h2>
+            <address>
+              12516 W Fairview Ave<br />Boise, ID 83713<br /><a
+                href="tel:+12083223388"
+                >(208) 322-3388</a
+              >
+            </address>
+            <a
+              class="text-link"
+              href="https://www.google.com/maps/search/?api=1&amp;query=12516+W+Fairview+Ave%2C+Boise%2C+ID+83713"
+              >Google Maps directions</a
+            >
+          </div>
+          <div class="stack">
+            <h2>Store hours</h2>
+            <p>Mon–Fri 9:30 AM–6:00 PM<br />Sat 9:30 AM–5:00 PM</p>
+            <p>Serving Boise and Meridian</p>
+          </div>
+        </div>
+        <div class="credits">
+          <p>Welch Music Center website redesign demo.</p>
+          <p>
+            Illustrative photography by
+            <a
+              href="https://unsplash.com/photos/a-grand-piano-sitting-in-a-living-room-c2LrvB1v5Gg"
+              >Pavel Avakumov / Unsplash</a
+            >
+            ·
+            <a
+              href="https://unsplash.com/photos/hands-playing-a-white-digital-piano-keyboard-3DNRnALlMTY"
+              >Zulfugar Karimov / Unsplash</a
+            >.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
